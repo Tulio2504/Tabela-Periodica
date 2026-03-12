@@ -1,0 +1,31 @@
+* {box-sizing: border-box;
+margin: 0;}
+
+table { width: 100%;
+height: 100vh;}
+
+td { border: solid 1px;
+    width: 5%;
+height: 8vh;}
+
+.borderless {border: none;}
+
+.naometais{ background-color: chartreuse ;}
+
+.Gasesnobres{background-color: darkcyan ;}
+
+.metaisalcalinos{background-color: darkgoldenrod;}
+
+.metaisalcalino-terrosos{background-color: khaki;}
+
+.semimetais{background-color: rgb(7, 134, 107);}
+
+.metaisdetransicao{background-color: rgb(228, 83, 83);}
+
+.outrosmetais{background-color: darkslategray;}
+
+.halogenios{background-color: rgb(173, 233, 233);}
+
+.Lantanideos{background-color: aquamarine;}
+
+.actinidios{background-color: rgb(137, 97, 175);}
